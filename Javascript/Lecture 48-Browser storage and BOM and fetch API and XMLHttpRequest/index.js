@@ -69,21 +69,21 @@ async function getUser(username = "Sapna16944") {
 
 /*=============TASK 1 : GITHUB PPROFILE FINDER=========== */
 
-document.querySelector("#github-form").addEventListener("submit", async (e) => {
-  e.preventDefault();
+// document.querySelector("#github-form").addEventListener("submit", async (e) => {
+//   e.preventDefault();
 
-  let username = document.querySelector("#github-username").value;
-  const data = await getUser(username);
+//   let username = document.querySelector("#github-username").value;
+//   const data = await getUser(username);
 
-  document.querySelector("#show-profile").innerHTML = `
-    <img src=${data.avatar_url} alt="" width:"200px">
-    <h2>${data.name}</h2>
-    <i>username : ${data.login}</i>
-    <p>bio : ${data.bio}</p>
-    <p>Followers : ${data.followers}</p>
-    <p>Following : ${data.following}</p>
-    <p>Public Repos : ${data.public_repos}</p>`;
-});
+//   document.querySelector("#show-profile").innerHTML = `
+//     <img src=${data.avatar_url} alt="" width:"200px">
+//     <h2>${data.name}</h2>
+//     <i>username : ${data.login}</i>
+//     <p>bio : ${data.bio}</p>
+//     <p>Followers : ${data.followers}</p>
+//     <p>Following : ${data.following}</p>
+//     <p>Public Repos : ${data.public_repos}</p>`;
+// });
 
 function updateStatus() {
   document.querySelector("#live-status").textContent = navigator.onLine
@@ -91,5 +91,10 @@ function updateStatus() {
     : "Offline";
 }
 
-window.addEventListener("online", updateStatus);
-window.addEventListener("offline", updateStatus);
+// window.addEventListener("online", updateStatus);
+// window.addEventListener("offline", updateStatus);
+
+const data = '{"name":"Sapna","age":21}';
+
+const student = JSON.parse(data);
+console.log(student);
